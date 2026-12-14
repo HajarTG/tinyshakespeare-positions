@@ -1,3 +1,11 @@
-
 __pycache__/
 *.pyc
+.pytest_cache/
+data/assets/input.txt
+eval/results/*
+!eval/results/.gitkeep
+figures/output/*
+!figures/output/.gitkeep
+ckpt/
+*.pt
+.ipynb_checkpoints/
