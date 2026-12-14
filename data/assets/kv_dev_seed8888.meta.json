@@ -1,0 +1,12 @@
+{
+ "seed": 8888,
+ "n_per_cell": 100,
+ "key_len": 4,
+ "val_len": 4,
+ "n_deciles": 11,
+ "vocab_size": 70,
+ "content_sha256": "1a2916b3e2bf854211c286a4423459920995ac82135198129b60511c4e44faa8",
+ "lengths": [
+  256
+ ]
+}
