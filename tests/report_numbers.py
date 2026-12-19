@@ -16,7 +16,7 @@ with torch.no_grad():
 print("KV cache max|diff|:", (full - torch.cat(outs, 1)).abs().max().item())
 for hk in (6, 3, 2, 1):
     mm = LlamaMini(Config(n_kv_heads=hk))
-    _, kv = mm(torch.randint(0, 65, (1, 256)), use_cache=True)
+    _, kv = mm(torch.randint(0, Config().vocab_size, (1, 256)), use_cache=True)
     mb = sum(a.numel() + b.numel() for a, b in kv) * 4 / 1e6
     print(f"n_kv_heads={hk}: params={mm.num_params()/1e6:.2f}M  cache(256 tok, fp32)={mb:.1f} MB")
 for s in POS_SCHEMES:

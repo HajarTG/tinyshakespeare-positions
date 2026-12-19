@@ -11,8 +11,8 @@ POS_SCHEMES = ("learned", "sinusoidal", "rope", "rope_pi", "rope_ntk")
 
 @dataclass
 class Config:
-    # --- size (6 layers, d=384 -> about 10.6M parameters with a character vocabulary) ---
-    vocab_size: int = 65          # must match the tokenizer (A)
+    # --- size (6 layers, d=384 -> about 10.6M parameters) ---
+    vocab_size: int = 70          # shared tokenizer: 65 characters + 5 special tokens (A)
     n_layers: int = 6
     d_model: int = 384
     n_heads: int = 6              # head_dim = d_model / n_heads = 64
